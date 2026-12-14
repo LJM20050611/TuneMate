@@ -186,7 +186,7 @@ def box(text, bg, border, padding=12):
     return t
 
 # ---------- Build document ----------
-output_path = r"d:\study\端的个人空间\音乐AI推荐\music\TuneMate_AI歌单整理管家_项目设计文档.pdf"
+output_path = r"d:\study\端的个人空间\音乐AI推荐\docs\TuneMate_AI歌单整理管家_项目设计文档.pdf"
 
 doc = BaseDocTemplate(
     output_path, pagesize=A4,

@@ -4,6 +4,12 @@
 
 这是独立 Demo，不是 QQ 音乐官方产品。不接入 QQ 音乐账号，也不会修改任何平台上的歌单。页面上的「AI 分析」由本地规则模拟，并标明演示模式。
 
+## 设计文档
+
+产品定位、痛点、功能范围、AI 方案、接口和表结构写在 [docs/TuneMate_AI歌单整理管家_项目设计文档.pdf](docs/TuneMate_AI歌单整理管家_项目设计文档.pdf)。
+
+文档描述的是完整方案：Vue3 前端，加上 Java 21、Spring Boot、MySQL 和大模型 API。当前仓库只实现了其中的前端 Demo，歌曲留在浏览器本地，分类和建议由规则模拟。文档里的后端、入库、轮询任务和整理报告还没有做。
+
 ## 启动
 
 需要 Node.js 18 及以上。
@@ -45,6 +51,7 @@ CSV 表头：
 ## 目录
 
 ```text
+docs/TuneMate_AI歌单整理管家_项目设计文档.pdf
 public/sample-playlist.csv          示例歌曲清单
 src/components/                     页面区域
 src/composables/usePlaylistWorkspace.ts
